@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simeon Belay - Web Page Bio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Simeon Belay</h1>
+    <p>I’m into software development, computer engineering, cybersecurity, and how people actually use systems.</p>
+
+    <nav aria-label="Main">
+      <a href="https://www.linkedin.com/in/simeonbelay">LinkedIn</a>
+      <a href="https://www.sciencefocus.com/science/fun-facts">Favorite Website</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="about-heading">
+      <h2 id="about-heading">About</h2>
+
+      <img src="simeon.jpg" alt="Headshot of Simeon Belay" width="260" height="260">
+
+      <p>
+        Howdy! My name is <strong>Simeon Belay</strong> and my field of study lies in software development,
+        computer engineering, and cybersecurity. My experiences include <em>ARM Assembly Programming</em>,
+        full stack web programming using Django/Next.js/SQL, and cybersecurity labs/CTF challenges.
+      </p>
+    </section>
+
+    <section aria-labelledby="access-heading">
+      <h2 id="access-heading">Accessibility interests</h2>
+      <h3>What I want to focus on</h3>
+
+      <p>
+        I’ve seen that the interface and user interaction can matter as much as the implementation,
+        especially in security-focused environments. That’s why I’m interested in HCI and accessible computing.
+      </p>
+
+      
+      <ul>
+        <li>Designing interfaces that reduce user mistakes (especially in security tools)</li>
+        <li>Testing usability/accessibility and improving clarity and feedback</li>
+      </ul>
+
+      <img src="divider.png" alt="Decorative image used as a page divider " aria-hidden="true" class="decorative">
+    </section>
+
+    <section aria-labelledby="course-heading">
+      <h2 id="course-heading">Courses & background</h2>
+      <p>
+        Courses like systems/architecture taught me constraints, software engineering taught me clarity and collaboration,
+        and cybersecurity reinforced how user behavior affects security outcomes.
+      </p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>If you’re into accessible design + security/usability overlap, reach out.</p>
+
+      <form
+        action="mailto:simeonbelay7@instance-20240822-144333?subject=HCI%20Team%20Project"
+        method="post"
+        enctype="text/plain"
+      >
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Send email</button>
+      </form>
+
+      <p>
+        <a href="#about-heading">back to top</a>
+      </p>
+    </section>
+  </main>
+
+</body>
+</html>
